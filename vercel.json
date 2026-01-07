@@ -1,0 +1,20 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/fetch-eod",
+      "schedule": "0 10 * * 1-5",
+      "timezone": "Asia/Kolkata"
+    },
+    {
+      "path": "/api/cron/evaluate-day",
+      "schedule": "15 16 * * 1-5",
+      "timezone": "Asia/Kolkata"
+    },
+    {
+      "path": "/api/cron/ai-predictions",
+      "schedule": "45 8 * * 1-5",
+      "timezone": "Asia/Kolkata"
+    }
+  ]
+}
+
